@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "agent-st"
+version = "0.1.0"
+description = ""
+authors = ["Andre Setiawan <ai.scientist.2025@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "agent_st" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0.0"
+langchain = ">=1.2.0,<2.0.0"
+langchain-qdrant = ">=1.1.0,<2.0.0"
+langchain-openai = ">=1.1.5,<2.0.0"
+python-dotenv = ">=1.2.1,<2.0.0"
+pandas = ">=2.3.3,<3.0.0"
+openpyxl = ">=3.1.5,<4.0.0"
+langfuse = ">=3.11.0,<4.0.0"
+langchain-classic = ">=1.0.0,<2.0.0"
+streamlit = ">=1.52.2,<2.0.0"
+nltk = ">=3.9.2,<4.0.0"
+scikit-learn = ">=1.8.0,<2.0.0"
+langchain-core = ">=1.2.7,<2.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
